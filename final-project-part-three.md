@@ -4,31 +4,41 @@
 [Final Data Story: The Illusion of Learning](https://carnegiemellon.shorthandstories.com/the-illusion-of-learning/index.html)
 
 # Changes made since Part II
-> Include few paragraphs that reflects on changes you made since the completion of Part II. 
+The original story structure stayed the same in my final data story, but I made a few changes based on the feedback I received in interviews. 
 
-Text here!
+One of the most important pieces of feedback was that I needed more visuals and less text-heavy sections. To address this, I built simple visuals in Tableau as well as infographics to take the place of lengthier explanations, like how the experiment was organized. I also simplified the visualizations to make more logical sense. One of the participants found the dot plots and scatterplots were harder to interpret. To address this, I made my visualizations simpler with a consistent color scheme and callouts/labels to highlight the key idea. I used gray for the No AI group, gold for the Standard AI, and blue for the AI tutor. I also created a slope chart to highlight the relationship more clearly. 
+
+I also finalized my recommendations to be more concrete. My original call to action was too broad so I made three specific recommendations to educators: guide student thinking, measure student understanding independently, and evaluate the AI tools before implementing them on a large scale. 
 
 ## The audience
-> Talk about who you identified as the audience for your final data story.  Include any other information you've used that helped you narrow the focus (e.g. insights from your interviews, personas, etc.).  Note any specific adjustments you made to your final project to make it work for your audience.
-
-Text here!
+The intended audience of my project is high school teachers and administrators who are wondering how to implement AI into their curriculum. I chose this audience because educators are responsible for making sure students are learning, and they make the decisions about which educational tools they use. I also believe they are in a position of increasing importance as AI becomes more accessible to students. I also wanted to make the story easier to understand for people who had little knowledge of statistics, so I made my visualizations simplistic and easy to understand at a glance. 
 
 ## Final design decisions
-> You can specifically break out your design decisions here, or include it under *Changes made since Part II* and delete this section. Talk about the design decisions you had to make along the way, and reflect on anything in particular that stands out to you that you learned working through the process.  Include any other information that helps round out your data story. 
+One major decision I went back and forth on was the color of the No AI group. Ultimately, I decided to go with gray even though that color doesn't necessarily stand out. I chose to do this because the study was on the effects of AI, so I decided it was better to assign those groups the colors. It also made the sharp decrease in performance stand out even more on the slope chart. The only tradeoff is that it makes the increase in performance from the No AI group hard to visualize, so I put a callout there. 
 
-Text here!
+I also decided to make a separate infographic for the design of the experiment to make it more understandable for readers as well as save space explaining the setup. It also enforces the central theme that the type of AI is what effects learning, not just whether or not it was used.
+
+I did have some trouble embedding my visualizations from Tableau public into Shorthand, and getting to format them the way I wanted. It would take a while to load if I had to make changes and republish, and the formatting was off. I decided to just export my graphs as .jpeg files because they were easier to format in Shorthand. Because of this, I decided not to create any interactive graphs. 
 
 ## References
-> **You should have already included detailed references on your Shorthand story** - if so, you do not need to list them twice, unless you used additional references for specific to your writeup. Use this section to capture any additional special notes or information necessary. If there is additional information for your shorthand readers that you've placed on this page, link from Shorthand to this page. Make sure to double-check that you aren't using copyright material and that you have added / updated any citations or other content that you used to create your data story.  Make sure you have cited external sources correctly.
+The full references for my research are included at the end of my published Shorthand story.
+
+My primary source was the research study by Bastani et al. (2025), Generative AI without guardrails can harm learning: Evidence from high school mathematics.
+
+I accessed the data through Carnegie Mellon University's Statistics & Data Science Data Repository. The Tableau visualizations and descriptive calculations were developed from this dataset.
+
+[Original research study — Bastani et al. (2025)](https://doi.org/10.1073/pnas.2422633122)
+
+[CMU Statistics & Data Science Repository — AI Learning Dataset](https://cmustatistics.github.io/data-repository/technology/ai-learning.html)
+
+I also consulted external research from Pew Research Center, the OECD, and Stanford while developing the broader narrative and recommendations.
 
 ## AI acknowledgements
-> If you used AI to help you complete this assignment (within the parameters of the instruction and course guidelines), detail your use of AI for this assignment here.
-
-Text here!
+I used AI-assisted image generation (ChatGPT) to help create supporting graphics, including the experimental design infographic. I also experimented with Shorthand's AI Creative Companion when developing the story's structure and visual presentation. I also used ChatGPT to troubleshoot issues in Tableau. 
 
 # Final thoughts
-> You can summarize any final thoughts / reflections that don't fit well in the previous sections here.  How did it go?  What did you run out of time for, or wish you had a chance to revisit?  What were you most excited about?  Include any final reflections as you think they might help us understand your process.  If you already included such reflections elsewhere, you can delete this section. 
+As I reflect on this project, I really enjoyed the opportunity to dive into a subject that is so prominent today. As a student who uses AI on a regular basis, I was interested in understanding where technology helps and where it hinders learning. One interesting finding that I want to highlight is that the AI tutor managed to avoid the negative impact on learning that Standard AI use demonstrated. This highlights that AI, when used properly, has the potential to facilitate, or at least not negatively impact, learning.
 
-Text here!
+I spent more time than I would like to admit troubleshooting Tableau and struggling to embed my visualizations. I do think it turned out well in the end, and if I had to do this over again, I would be able to avoid those mistakes. The biggest lesson that I learned from this project and class is that storytelling requires understanding of the audience, a narrative structure, and intentional design. It is not just a matter of creating an accurate chart. 
 
 
