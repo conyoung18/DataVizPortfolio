@@ -2,7 +2,7 @@
 
 # Wireframes / storyboards
 
-[[https://app.shorthand.com/organisations/JSrgFWI7zn/stories/TphkEaqKdf](https://carnegiemellon.shorthandstories.com/6112dce2-0e85-47ce-a2c3-345cb418c728/index.html)](https://carnegiemellon.shorthandstories.com/f8d97a9d-355c-4fbf-b2e1-da8621c9b384/index.html)
+[https://app.shorthand.com/organisations/JSrgFWI7zn/stories/TphkEaqKdf](https://carnegiemellon.shorthandstories.com/6112dce2-0e85-47ce-a2c3-345cb418c728/index.html)
 
 # User research 
 
