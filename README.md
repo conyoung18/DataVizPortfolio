@@ -20,14 +20,15 @@ Hello! My name is Connor Young and I am a Master of Information Systems Manageme
 
 # Examples
 
-## Assignment: [Visualizing Government Debt](https://conyoung18.github.io/DataVizPortfolio/visualizing-government-debt)
-For this assignment, make sure you set up and link to a new page.  This page is linking to a new Markdown document called `visualizing-government-debt.md`.  For links to Markdown files in your repository, you can just include the name of the page without the `.md` extension. 
+## Assignment: [Visualizing Government Debt](https://conyoung18.github.io/DataVizPortfolio/dataviz-examples)
 
-## Assignment 3&4: [Critique by Design](https://conyoung18.github.io/DataVizPortfolio/critique-by-design)
-For this assignment, make sure you set up and link to a new page.  This page is linking to a new Markdown document called `critique-by-design.md`.  
+## Assignment: [Critique by Design](https://conyoung18.github.io/DataVizPortfolio/critique-by-design)
 
 ## Final project
-Here it might be helpful to include a high-level description of your final project. 
+For my final project in Carnegie Mellon University's Telling Stories with Data course, I explored whether generative AI genuinely improves student learning or simply helps students perform better on assignments.
+
+Using data from a study of nearly 1,000 high school students in Turkey, I analyzed the differences between traditional learning, unrestricted AI assistance, and a guided AI tutor. Through Tableau visualizations and an interactive Shorthand story, I highlighted a surprising finding: AI dramatically improved practice performance, but those advantages did not translate into better independent exam results.
+
 [Part I](final-project-part-one)
 [Part II](final-project-part-two)
-Part III(final-project-part-three)
+[Part III](final-project-part-three)
